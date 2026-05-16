@@ -2,7 +2,7 @@
 
 # 🎬 Note4Media
 
-**音视频 → 结构化笔记。任何视频链接、播客链接、本地音视频文件，一键生成思维导图 + 章节摘要 + 核心观点。**
+**音视频 → 结构化笔记。任何视频链接、播客链接、本地音视频文件，一键生成思维导图 + 章节摘要 + 核心观点。推荐配合 Obsidian、Notion 等笔记软件使用。**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
@@ -24,6 +24,7 @@ AI ：✓ 下载视频
     ✓ faster-whisper 转录为文字
     ✓ 提取关键帧
     ✓ 生成结构化笔记 → 思维导图 + 章节摘要 + 核心观点表
+    → 笔记写入你的 Obsidian vault，自动融入知识体系
 ```
 
 **核心能力**：yt-dlp 下载 → ffmpeg 处理 → faster-whisper 转录 → LLM 生成笔记。全程本地运行，不依赖云端 API。
